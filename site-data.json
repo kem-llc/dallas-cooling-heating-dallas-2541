@@ -1,27 +1,27 @@
 {
   "business": {
     "name": "Dallas Cooling & Heating",
-    "shortName": "Dallas Cooling & Heating",
-    "tagline": "Your Trusted HVAC Partner in Dallas",
+    "shortName": "Dallas Cooling",
+    "tagline": "Top-Rated HVAC Service in Dallas, TX",
     "niche": "HVAC / AC Repair",
     "phone": "(469) 902-2541",
     "address": "Done",
     "city": "Dallas, TX",
-    "hours": "Mon–Fri: 7am–7pm | Sat: 8am–4pm | Sun: Emergencies Only",
-    "ctaLabel": "Schedule Service",
+    "hours": "Mon–Fri 7am–7pm, Sat 8am–4pm, Sun Closed",
+    "ctaLabel": "Get a Free Estimate",
     "headerCta": "Call Now"
   },
   "seo": {
-    "title": "Dallas Cooling & Heating | AC Repair & HVAC Services in Dallas, TX",
-    "description": "Dallas Cooling & Heating provides expert AC repair, heating, and HVAC installation in Dallas, TX. Fast, reliable service with upfront pricing. Call (469) 902-2541."
+    "title": "Dallas Cooling & Heating | AC Repair & HVAC Service in Dallas, TX",
+    "description": "Dallas Cooling & Heating provides expert AC repair, installation, and HVAC services in Dallas, TX. Fast, reliable, and affordable. Call (469) 902-2541."
   },
   "home": {
     "hero": {
-      "eyebrow": "Dallas' Premier HVAC Service",
-      "headline": "When Your AC Fails, We Answer",
-      "subheadline": "Fast, professional AC repair and HVAC services in Dallas, TX. Same-day service available. Call now to beat the heat.",
-      "primaryCta": "Call (469) 902-2541",
-      "secondaryCta": "Get a Free Quote"
+      "eyebrow": "Trusted HVAC Experts in Dallas, TX",
+      "headline": "Fast, Reliable AC Repair & Heating Services",
+      "subheadline": "Family-owned and committed to keeping your home comfortable year-round with honest pricing and quality workmanship.",
+      "primaryCta": "Schedule Service",
+      "secondaryCta": "Call (469) 902-2541"
     },
     "stats": [
       {
@@ -29,105 +29,105 @@
         "label": "Happy Customers Served"
       },
       {
-        "value": "4.9",
-        "label": "Average Customer Rating"
-      },
-      {
         "value": "15+",
         "label": "Years of Experience"
       },
       {
+        "value": "4.9",
+        "label": "Average Customer Rating"
+      },
+      {
         "value": "100%",
-        "label": "Satisfaction Guaranteed"
+        "label": "Satisfaction Guarantee"
       }
     ],
     "featureSections": [
       {
         "eyebrow": "Expert AC Repair",
-        "title": "Fast, Reliable Air Conditioning Repair in Dallas",
-        "body": "When your AC breaks down in the Texas heat, you need a technician you can trust. Our NATE-certified technicians diagnose and repair all makes and models quickly, often the same day. We use quality parts and offer upfront pricing—no surprises.",
+        "title": "Beat the Dallas Heat with Fast AC Repairs",
+        "body": "When your AC breaks down, you need someone who can fix it fast. Our NATE-certified technicians diagnose and repair all makes and models, often same-day. We prioritize getting your system back up and running so your family stays cool.",
         "bullets": [
           "Same-day service available",
-          "Upfront, honest pricing",
-          "All major brands serviced"
+          "Transparent pricing with no hidden fees",
+          "Upfront diagnosis before work begins"
         ],
         "reverse": false,
-        "cardLabel": "Peace of Mind",
-        "cardTitle": "Warranty-Backed Repairs",
-        "cardBody": "All repairs come with a 100% satisfaction guarantee and a warranty on parts and labor."
+        "cardLabel": "Why It Matters",
+        "cardTitle": "Your Comfort Is Our Priority",
+        "cardBody": "Dallas summers are brutal. A broken AC isn't just uncomfortable—it can be dangerous. We respond quickly and fix it right the first time."
       },
       {
-        "eyebrow": "Installation & Replacement",
-        "title": "Energy-Efficient HVAC Installation in Dallas",
-        "body": "Upgrade your home comfort with a new, high-efficiency HVAC system. We help you choose the right system for your home and budget, and our experienced crew installs it with precision. Enjoy lower energy bills and consistent comfort year-round.",
+        "eyebrow": "Heating & Furnace",
+        "title": "Stay Warm All Winter with Reliable Heating Services",
+        "body": "From furnace repairs to complete heating system installations, we ensure your home stays cozy during cold snaps. We work with gas, electric, and heat pump systems to provide efficient and dependable heat.",
         "bullets": [
-          "Free in-home consultation",
-          "Financing options available",
-          "Trane, Carrier, Lennox & more"
+          "Furnace repair and replacement",
+          "Heat pump maintenance and tune-ups",
+          "24/7 emergency heating service"
         ],
         "reverse": true,
-        "cardLabel": "Savings",
-        "cardTitle": "Reduce Energy Bills",
-        "cardBody": "Modern systems can cut your cooling costs by up to 30%."
+        "cardLabel": "Peace of Mind",
+        "cardTitle": "Expert Heating Solutions",
+        "cardBody": "Don't get left in the cold. Our team ensures your heating system is ready for winter with thorough inspections and quality repairs."
       }
     ],
     "whyTitle": "Why Choose Dallas Cooling & Heating",
     "whyChooseUs": [
       {
-        "title": "Licensed & Insured",
-        "description": "We are fully licensed and insured in Texas, so you can trust our work meets the highest safety and quality standards."
+        "title": "Experienced Technicians",
+        "description": "Our team has over 15 years of combined experience servicing HVAC systems in the Dallas area."
       },
       {
-        "title": "Upfront Pricing",
-        "description": "No hidden fees, no surprises. We provide a clear estimate before any work begins."
+        "title": "Honest, Upfront Pricing",
+        "description": "We provide clear estimates before any work begins, so you never face surprise charges."
       },
       {
-        "title": "NATE-Certified Technicians",
-        "description": "Our technicians hold North American Technician Excellence (NATE) certification, ensuring expert service every time."
+        "title": "Fast Response Times",
+        "description": "We understand emergencies happen. We prioritize same-day service to restore your comfort quickly."
       },
       {
-        "title": "100% Satisfaction Guarantee",
-        "description": "We stand behind our work. If you're not happy, we'll make it right."
+        "title": "Satisfaction Guaranteed",
+        "description": "We stand behind our work with a 100% satisfaction guarantee. If you're not happy, we make it right."
       }
     ],
     "testimonials": [
       {
-        "quote": "They fixed my AC in under two hours on a 100-degree day. Professional and fair priced. Highly recommend.",
-        "author": "Michael T.",
-        "role": "Lakewood Homeowner"
+        "quote": "They arrived on time, diagnosed the problem quickly, and had my AC running in an hour. Fair price too. Highly recommend!",
+        "author": "Mike R.",
+        "role": "Lakewood homeowner"
       },
       {
-        "quote": "We had a new system installed and the team was punctual, clean, and explained everything. Our energy bill dropped noticeably.",
-        "author": "Jennifer L.",
-        "role": "Preston Hollow Resident"
+        "quote": "Our furnace went out in January and they came out the same day. Professional and courteous. Will use again.",
+        "author": "Linda S.",
+        "role": "Preston Hollow resident"
       },
       {
-        "quote": "I've used them for years. Always responsive, honest, and the work is top-notch. They're my go-to HVAC company.",
-        "author": "Robert K.",
-        "role": "Oak Lawn Business Owner"
+        "quote": "I've used them for both AC and heating maintenance. Always great service and they explain everything clearly.",
+        "author": "Tom K.",
+        "role": "Uptown Dallas renter"
       }
     ],
     "cta": {
-      "headline": "Ready to Beat the Heat?",
-      "subheadline": "Schedule your AC repair or HVAC service today. Same-day appointments available.",
-      "primaryCta": "Call (469) 902-2541",
-      "secondaryCta": "Request Appointment"
+      "headline": "Ready to Get Comfortable?",
+      "subheadline": "Call us today or book online for fast, reliable HVAC service in Dallas.",
+      "primaryCta": "Book Online",
+      "secondaryCta": "Call (469) 902-2541"
     }
   },
   "servicesPage": {
-    "intro": "From emergency AC repairs to full system installations, Dallas Cooling & Heating offers a full range of HVAC services to keep your home comfortable year-round. Our experienced technicians use the latest tools and techniques to deliver fast, reliable service."
+    "intro": "From emergency AC repairs to full heating system installations, Dallas Cooling & Heating offers comprehensive HVAC services for Dallas homeowners. Our experienced technicians use the latest tools and techniques to ensure your system runs efficiently year-round."
   },
   "services": [
     {
       "icon": "01",
-      "title": "AC Repair",
-      "shortDescription": "Fast, expert air conditioning repair in Dallas. Same-day service available.",
-      "longDescription": "When your AC stops working, you need a repair service you can count on. Our technicians are trained to diagnose and fix issues quickly, restoring comfort to your home. We repair all makes and models, and we use only high-quality replacement parts. Plus, we offer upfront pricing so you know exactly what to expect.",
+      "title": "AC Repair & Service",
+      "shortDescription": "Fast, reliable air conditioning repair for all makes and models.",
+      "longDescription": "When your AC stops working, you need a technician who can diagnose and fix the problem quickly. Our NATE-certified experts handle everything from refrigerant leaks and compressor failures to thermostat issues and electrical problems. We use advanced diagnostic equipment to pinpoint the issue and get your system cooling again.",
       "benefits": [
-        "Same-day service for emergencies",
-        "Upfront, transparent pricing",
-        "All major brands serviced",
-        "Warranty on parts and labor"
+        "Same-day service for emergency repairs",
+        "Transparent diagnostics with no hidden costs",
+        "Warranty-backed repairs using quality parts",
+        "Preventative maintenance plans available"
       ],
       "process": [
         {
@@ -135,171 +135,167 @@
           "description": "We thoroughly inspect your system to identify the root cause of the problem."
         },
         {
-          "title": "Estimate",
-          "description": "We provide a clear, detailed estimate before any work begins."
+          "title": "Repair",
+          "description": "Our technicians perform the necessary repairs using high-quality components."
         },
         {
-          "title": "Repair",
-          "description": "Our technicians perform the repair efficiently, testing to ensure everything works perfectly."
+          "title": "Test & Verify",
+          "description": "We test your system to ensure it's running efficiently and answer any questions."
         }
       ],
       "faqs": [
         {
-          "question": "Do you offer emergency AC repair?",
-          "answer": "Yes, we offer same-day emergency repair services. Call our office to schedule."
+          "question": "How quickly can you respond to an AC emergency?",
+          "answer": "We offer same-day service for most AC emergencies. Call us and we'll prioritize your repair."
         },
         {
-          "question": "What brands do you repair?",
-          "answer": "We repair all major brands including Trane, Carrier, Lennox, Rheem, Goodman, and more."
+          "question": "Do you charge for diagnostic calls?",
+          "answer": "We charge a flat diagnostic fee that covers the inspection and is credited toward any repair work."
         }
       ],
-      "slug": "ac-repair"
+      "slug": "ac-repair-service"
     },
     {
       "icon": "02",
-      "title": "Heating Repair",
-      "shortDescription": "Reliable furnace and heater repair to keep your home warm all winter.",
-      "longDescription": "Don't let a broken furnace leave you in the cold. Our team provides prompt, professional heating repair in Dallas. Whether it's a gas furnace, heat pump, or electric heater, we have the expertise to get it running safely and efficiently. We prioritize safety and comfort.",
+      "title": "Heating & Furnace Repair",
+      "shortDescription": "Expert heating repair and installation to keep you warm all winter.",
+      "longDescription": "Our heating services cover gas furnaces, electric heaters, and heat pumps. Whether your furnace won't ignite, your heat pump is blowing cold air, or you need a full system replacement, we have the expertise to handle it. We focus on safety, efficiency, and reliability.",
       "benefits": [
-        "Prompt response times",
-        "Expertise in all heating systems",
-        "Safety inspections included",
-        "Affordable rates"
+        "Emergency heating service available",
+        "Furnace tune-ups to improve efficiency",
+        "System replacement and installation",
+        "Carbon monoxide safety checks included"
       ],
       "process": [
         {
           "title": "Inspection",
-          "description": "We inspect your heating system to determine the issue and check for safety hazards."
+          "description": "We examine your heating system for wear, safety hazards, and performance issues."
         },
         {
-          "title": "Quote",
-          "description": "You receive a fixed-price quote before any work is done."
+          "title": "Repair or Replace",
+          "description": "We recommend the best solution and perform the work with minimal disruption."
         },
         {
-          "title": "Repair",
-          "description": "We complete the repair and test the system to ensure optimal performance."
+          "title": "Final Check",
+          "description": "We test the system, check airflow, and ensure your home heats evenly."
         }
       ],
       "faqs": [
         {
           "question": "How often should I service my furnace?",
-          "answer": "We recommend annual maintenance to keep your furnace running efficiently and safely."
+          "answer": "We recommend annual maintenance before the heating season to ensure efficiency and safety."
         },
         {
-          "question": "Do you repair heat pumps?",
-          "answer": "Yes, we service and repair all types of heat pumps, including ductless mini-splits."
+          "question": "What are signs my furnace needs repair?",
+          "answer": "Unusual noises, uneven heating, high energy bills, or yellow pilot light are common signs."
         }
       ],
-      "slug": "heating-repair"
+      "slug": "heating-furnace-repair"
     },
     {
       "icon": "03",
-      "title": "HVAC Installation",
-      "shortDescription": "Expert installation of energy-efficient heating and cooling systems.",
-      "longDescription": "Upgrade your home's comfort with a new HVAC system from Dallas Cooling & Heating. We help you select the right system based on your home's size, efficiency needs, and budget. Our installation team follows best practices to ensure peak performance and longevity. Enjoy lower energy bills and consistent temperatures.",
+      "title": "HVAC Installation & Replacement",
+      "shortDescription": "Professional installation of energy-efficient HVAC systems.",
+      "longDescription": "Upgrading your HVAC system can improve comfort, indoor air quality, and energy savings. We help you choose the right system for your home size and budget, then handle the installation from start to finish. We work with top brands like Trane, Carrier, and Lennox.",
       "benefits": [
-        "Free in-home consultation",
-        "Financing options available",
-        "High-efficiency systems",
-        "Professional installation with warranty"
+        "Free consultation and load calculation",
+        "Energy-efficient system recommendations",
+        "Professional installation with permits",
+        "Financing options available"
       ],
       "process": [
         {
-          "title": "Consultation",
-          "description": "We visit your home to assess your needs and recommend the best system."
-        },
-        {
-          "title": "Proposal",
-          "description": "You receive a detailed proposal with system options and pricing."
+          "title": "Assessment",
+          "description": "We evaluate your home's cooling and heating needs and recommend the best system."
         },
         {
           "title": "Installation",
-          "description": "Our crew installs your new system with care, cleanup included."
+          "description": "Our team removes old equipment and installs the new system to manufacturer specifications."
+        },
+        {
+          "title": "Commissioning",
+          "description": "We test the system, calibrate settings, and ensure optimal performance."
         }
       ],
       "faqs": [
         {
-          "question": "How long does installation take?",
+          "question": "How long does an HVAC installation take?",
           "answer": "Most installations are completed in one to two days, depending on complexity."
         },
         {
-          "question": "Do you offer financing?",
-          "answer": "Yes, we offer flexible financing options to fit your budget."
+          "question": "Do you offer financing for new systems?",
+          "answer": "Yes, we offer flexible financing options to make your upgrade affordable."
         }
       ],
-      "slug": "hvac-installation"
+      "slug": "hvac-installation-replacement"
     },
     {
       "icon": "04",
-      "title": "Preventive Maintenance",
-      "shortDescription": "Keep your HVAC system running efficiently with regular maintenance plans.",
-      "longDescription": "Preventive maintenance is the key to avoiding costly breakdowns and extending the life of your HVAC system. Our maintenance plans include thorough inspections, cleaning, and tune-ups twice a year. You'll enjoy priority service, discounts on repairs, and peace of mind knowing your system is in top shape.",
+      "title": "Maintenance & Tune-Ups",
+      "shortDescription": "Keep your system running efficiently with regular maintenance.",
+      "longDescription": "Preventative maintenance extends the life of your HVAC system and prevents costly breakdowns. Our maintenance plans include thorough inspections, cleaning, and tune-ups for both heating and cooling systems. We also provide priority service and discounts for members.",
       "benefits": [
+        "Improved energy efficiency and lower bills",
+        "Fewer emergency repairs",
         "Extended equipment lifespan",
-        "Improved energy efficiency",
-        "Priority scheduling",
-        "Discounts on repairs"
+        "Priority scheduling and exclusive discounts"
       ],
       "process": [
         {
           "title": "Inspection",
-          "description": "We check all components for wear, cleanliness, and proper operation."
+          "description": "We check all components including coils, filters, motors, and electrical connections."
         },
         {
           "title": "Cleaning & Tune-Up",
-          "description": "We clean coils, replace filters, lubricate moving parts, and calibrate thermostat."
+          "description": "We clean coils, adjust settings, lubricate moving parts, and replace filters."
         },
         {
-          "title": "Report",
-          "description": "You receive a detailed report of our findings and recommendations."
+          "title": "Report & Recommendations",
+          "description": "We provide a detailed report and suggest any minor repairs to prevent future issues."
         }
       ],
       "faqs": [
         {
-          "question": "How often should I get maintenance?",
+          "question": "How often should I schedule maintenance?",
           "answer": "We recommend twice a year: once in spring for AC and once in fall for heating."
         },
         {
           "question": "Can I sign up for a maintenance plan?",
-          "answer": "Yes, we offer affordable annual plans that include two visits and extra perks."
+          "answer": "Yes, we offer affordable annual plans that cover both AC and heating tune-ups."
         }
       ],
-      "slug": "preventive-maintenance"
+      "slug": "maintenance-tune-ups"
     }
   ],
   "about": {
-    "headline": "Dallas Cooling & Heating: Your Local HVAC Experts",
-    "mission": "To provide Dallas homeowners and businesses with reliable, honest, and high-quality HVAC services at fair prices.",
+    "headline": "Your Trusted Dallas HVAC Partner",
+    "mission": "To provide honest, high-quality HVAC services that keep Dallas homes comfortable and safe, with transparent pricing and exceptional customer care.",
     "story": [
-      "Dallas Cooling & Heating was founded with a simple mission: deliver exceptional HVAC service to the Dallas community. With over 15 years of experience, our team has grown from a small operation to a trusted name in home comfort. We believe in doing the job right the first time, treating every home like our own.",
-      "Our technicians are continuously trained on the latest technologies and best practices. We pride ourselves on our reputation for honesty, transparency, and craftsmanship. Whether it's a minor repair or a full system replacement, we approach every job with the same dedication to excellence."
+      "Dallas Cooling & Heating was founded with a simple mission: deliver reliable HVAC service that homeowners can trust. Our founder, a Dallas native, saw too many customers overpay for subpar repairs and decided to build a company focused on integrity and craftsmanship. Starting with a single truck, we grew by word-of-mouth, earning a reputation for fast, fair, and expert service.",
+      "Today, we serve the entire Dallas area with a team of certified technicians who share our values. We invest in ongoing training and state-of-the-art equipment to ensure every job is done right. Whether it's a routine tune-up or an emergency repair, we treat every home like our own."
     ],
     "highlight": {
       "stat": "500+",
-      "label": "Happy Customers"
+      "label": "Homes Served"
     },
     "coreValues": [
       {
         "title": "Integrity",
-        "description": "We do what we say, charge fairly, and never recommend unnecessary repairs."
+        "description": "We always do what's right for the customer, even if it means recommending a less expensive fix."
       },
       {
         "title": "Quality",
-        "description": "We use top-tier equipment and materials to ensure lasting results."
+        "description": "We use top-tier parts and follow best practices to ensure lasting results."
       },
       {
-        "title": "Community",
-        "description": "We are proud to serve Dallas and support local families and businesses."
-      },
-      {
-        "title": "Reliability",
-        "description": "We show up on time and get the job done efficiently."
+        "title": "Responsiveness",
+        "description": "We know your time is valuable, so we show up on time and work efficiently."
       }
     ]
   },
   "contact": {
     "headline": "Get in Touch",
-    "subheadline": "Ready to schedule service or have a question? We're here to help.",
+    "subheadline": "Ready to schedule service or have a question? Call or fill out our form and we'll get back to you quickly.",
     "primaryCta": "Call (469) 902-2541",
     "formCta": "Send Message",
     "serviceAreas": [
@@ -308,13 +304,13 @@
       "University Park",
       "Lakewood",
       "Preston Hollow",
-      "Oak Lawn",
       "Uptown",
-      "Downtown Dallas"
+      "Oak Lawn",
+      "East Dallas"
     ]
   },
   "social_proof": {
-    "rating": 5,
+    "rating": "",
     "reviews": null
   },
   "meta": {
